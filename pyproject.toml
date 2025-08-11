@@ -1,0 +1,11 @@
+[project]
+name = "bailian"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "crawl4ai>=0.7.2",
+    "html2text>=2025.4.15",
+    "trafilatura>=2.0.0",
+]

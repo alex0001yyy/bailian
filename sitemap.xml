@@ -1,0 +1,2512 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
+
+
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/what-is-model-studio?spm=a2c4g.11174283.0.i0</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>1.00</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/what-is-model-studio</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/model-user-guide/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/application-user-guide/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/model-api-reference/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/applicantion-api-reference/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/deprecated-features/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/get-started-with-models/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/single-agent-application</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/workflow-application/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/model-training-overview</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/models</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/deepseek-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/first-api-call-to-qwen</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/build-knowledge-base-qa-assistant-without-coding</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/new-free-quota</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/billing-for-model-studio</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/deep-thinking</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/core-concepts/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/multimodal/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/speech-recognition-and-synthesis/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/image-editing-and-generation/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/video-editing-and-generation/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/embedding-guide/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/tool-calls/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/inference-optimization/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/third-party-tools/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/fine-tuning-and-deployment/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/model-evaluation/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/model-data-overview/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/model-permission-management/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/transmission-security/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/secure-storage/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/model-content-security/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/use-cases/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/billing/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/support/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/run-steps</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/emo-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/emo-detect-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/emoji-detect-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/text-to-video-prompt</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-node-description</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/ccai-product-billing</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/developer-reference/sensevoice-recorded-speech-recognition-restful-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/start-using/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/llm-application/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/model-context-protocol/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/application-center-1/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/application-sharing/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/bailian-application-calling/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/application-data/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/application-gallery/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/assistant-api/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/application-permission-management/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/application-use-cases/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/application-support/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/support/related-agreements</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/preparations/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/chat/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/image-generation/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/video-generation-api/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/omni-realtime-api/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/qwen-tts-realtime-api/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/speech-synthesis-and-speech-recognition/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/general-text-embedding/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/multimodal-vector/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/more-models/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/toolkits-and-frameworks/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/developer-reference/deploy-dedicated-services/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/developer-reference/model-training/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/more-about-models/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/application-faq</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/application-call/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/application-component-api-reference/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/frameworks/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/assistantapi/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/more/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/connection-pool-configuration</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/plug-in-center-old-version/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/manage-processes-old/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/how-to-use-search-filters</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/rate-limit</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/model-announcements</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/rag-knowledge-base</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/upload-file</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/mcp-quickstart</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/plug-in-overview</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/use-agent-or-workflow-as-component</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/long-term-memory</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/text-to-speech</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/vision/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/bailian-service-linked-role</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/ui-designer</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/share-an-application</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/long-context-qwen-long</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/compliance-and-launch-filing-guide-for-ai-apps-powered-by-the-tongyi-model</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/application-introduction</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/call-single-agent-application</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/openai-file-interface</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/mcp-introduction</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/how-to-create-a-custom-plug-in</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/invoke-workflow-application</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/call-application-through-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/pass-through-of-application-parameters</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/error-code</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/multi-agent-application</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/developer-reference/paraformer-asr-phrase-manager</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/model-depreciation</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/prompt-engineering-guide</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/model-training-on-console</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/model-deployment</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/model-evaluation-overview</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/text-generation</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/use-qwen-by-calling-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/batch-interfaces-compatible-with-openai</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/context-cache</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/qwen-omni</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/realtime</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/client-events</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/server-events</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/qvq</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/qwen-vl-ocr</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/audio-language-model</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/recording-file-recognition</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/math-language-model</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/qwen-coder</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/qwen3-coder-plus-price-drop</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/machine-translation</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/data-mining-qwen-doc</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/stream</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/kimi-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-details-of-llama3-2-text-image</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/videos/baichuan-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/videos/minimax-llm-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/text-to-image-v2-api-reference</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/text-to-image-api-reference</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/wanx-image-edit</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/wanx-image-edit-api-reference</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/wanx-sketch-to-image-api-reference</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/vary-region-api-reference</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/portrait-style-redraw-api-reference</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/wanx-background-generation-api-reference</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/image-scaling-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/image-instance-segmentation-api-reference</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/image-erase-completion-api-reference</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/virtual-model-api-details</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/shoe-model-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/creative-poster-generation</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/facechain-face-detection-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/facechain-finetune-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/facechain-generation</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/fill-texture-effect-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/word-transformer-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/outfitanyone-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/aitryon-plus-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/aitryon-parsing-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/ai-fitting-picture-finishing-api-details</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/stable-diffusion-apis</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/flux-api-reference/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/qwen-tts</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/qwen-tts-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/qwen-tts-realtime</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/qwen-tts-realtime-client-events</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/qwen-tts-realtime-server-events</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/cosyvoice-large-model-for-speech-synthesis/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/sambert-speech-synthesis/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/gummy-speech-recognition-translation/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/paraformer-api/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/paraformer-real-time-speech-recognition-api/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/sensevoice-speech-recognition/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/sensevoice-recorded-speech-recognition-java-sdk</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/text-to-video-api-reference</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/image-to-video-api-reference/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/image-to-video-by-first-and-last-frame-api-reference</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/wanx-vace-api-reference</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/animate-anyone-detect-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/animate-anyone-template-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/animateanyone-video-generation-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/liveportrait-detect-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/liveportrait-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/emoji-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/videoretalk-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/video-style-transform-api-reference</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/text-embedding-synchronous-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/text-embedding-batch-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/multimodal-embedding-api-reference</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/opennlu-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/text-rerank-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/tongyi-farui-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/intent-detect-capability</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/role-play</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/get-api-key</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/configure-api-key-through-environment-variables</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/install-sdk/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/qwen-function-calling</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/chatbox</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/dify</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/model-telemetry</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/use-workspace</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/cline</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/json-mode</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/model-studio-release-notes</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/embedding</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/batch-inference</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/multi-round-conversation</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/partial-mode</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/specialized-models/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/real-time-speech-recognition</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/real-time-speech-translation</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/paraformer-real-time-speech-recognition-java-sdk</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/paraformer-real-time-speech-recognition-python-sdk</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/real-time-websocket-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/real-time-java-sdk</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/websocket-for-paraformer-real-time-service</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/real-time-python-sdk</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/sensevoice-recorded-speech-recognition-python-sdk</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/text-to-image</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/style-repaint</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/image-background-generation</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/image-expansion</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/user-guide/virtual-model-generation</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/shoes-and-boots-model</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/creative-poster-generation-overview</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/image-instance-segmentation</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/image-erasure-and-completion</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/vary-region</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/user-guide/sketch-to-image</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/use-video-generation</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/web-search</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/claude-code</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/first-call-to-image-and-video-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/fine-tuning-api-guide</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/model-deployment-quick-start</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/create-model-evaluation-task</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/execute-model-evaluation-task</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/view-model-evaluation-task-result</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/evaluation-metrics</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/training-set-and-evaluation-set</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/data-processing</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/permission-management-overview</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/member-management</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/role-management</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/bailian-ram-permission</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/grant-control-permission-to-ram-user</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/grant-the-business-space-permission-to-ram-users</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/grant-data-access-permission-to-ram-user</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/use-a-ram-role-to-log-in-and-use-bailian</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/encrypted-access-to-model-inference</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/model-interface-aes-encryption</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/access-model-studio-through-privatelink</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/configure-an-endpoint-and-initiate-a-connection</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/configure-zone-ip</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/configure-resources-in-private-network</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/configure-mse</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/content-security</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/use-cases/create-an-ai-shopping-assistant</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/text-to-image-prompt</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/build-rag-applications-based-on-llamaindex</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/use-multi-agent-to-query-alibaba-cloud-resource-information</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/model-training-best-practices</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/use-llm-to-convert-document-to-video</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/analysis-of-gbi-virtual-data-source-best-practices</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/faq-about-alibaba-cloud-model-studio</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/obtain-api-key-app-id-and-workspace-id</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/runs</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/streaming</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/emo-quick-start/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/async-task-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/manage-asynchronous-tasks</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/get-temporary-file-url</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/liveportrait-quick-start/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/emoji-quick-start/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/definition-and-values-of-process-variables</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/llm-node</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/script-node</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/official-application-tongyi-xiaomi-ccai-dialogue-analysis-aio/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/product-overview-1</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/tongyi-xiaomi-ccai-aio-user-guide</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/paraformer-best-practices</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/paraformer-speech-recognition/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/mcp-faq</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/plugins</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/prompt-template</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/prompt-custom-template</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/optimize-prompt</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/prompt-sample-optimization</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/prompt-feedback-optimization</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/invoke-agent-orchestration-application</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/rag-knowledge-base-api-guide</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/data-category-operations-descriptions</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/data-import-instructions</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/evaluate-application/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/application-observation</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/ui-application-data</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/official-application-aipodcast/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/multimodal-products/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/xiyan-gbi/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/tongyi-farui/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/quanmiao-solution-products/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/quanmiao-light-application-series/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/official-application-tongyi-xiaomi-ccai-chatbot-agent/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/tongyi-dianjin/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/tongyi-docmining/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/create-application-from-template</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/quick-start-of-assistant-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/application-permission-management-overview</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/component-management</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/add-an-ai-assistant-to-your-website-in-10-minutes</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/add-an-ai-assistant-to-your-work-wechat-in-10-minutes</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/add-an-ai-assistant-to-your-wechat-in-10-minutes</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/add-an-ai-assistant-to-your-dingtalk-in-10-minutes</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/build-rag-application-based-on-local-retrieval</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/quickly-build-rag-applications-with-low-code</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/rag-optimization</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/outfitanyone/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/facechain-portrait-generation/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/wordart-quick-start/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/stable-diffusion-quick-start/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/image-faq</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/animateanyone-quick-start/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/videoretalk/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/omni-realtime-python-sdk</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/omni-realtime-java-sdk</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/omni-realtime-interaction-process</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/qwen-tts-realtime-python-sdk</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/qwen-tts-realtime-java-sdk</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/interactive-process-of-qwen-tts-realtime-synthesis</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/cosyvoice-python-sdk</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/cosyvoice-websocket-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/cosyvoice-java-sdk</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/sambert-java-sdk</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/sambert-websocket-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/sambert-python-sdk</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/compatibility-of-openai-with-dashscope</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/completions</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/qwen-vl-compatible-with-openai</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/embedding-interfaces-compatible-with-openai</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/use-bailian-in-langchain</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/model-deployment-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/deployment-api-billing</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/model-training-api-reference</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/developer-reference/model-customization-file-management-service</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/obtain-temporary-authentication-token</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/model-calling-in-sub-workspace</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-overview</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-endpoint</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-ram</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-dir/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-changeset</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/llamaindex/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/spring-ai-alibaba-integrate-llm-application</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/assistant</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/thread</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/message</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/call-example</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/get-accesskey-appid-and-agentkey</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/application-obtain-temporary-authentication-token</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/upload-documents-by-calling-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/document-segmentation/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/manage-api-plug-ins</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/define-manifest</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/start-node</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/notes-on-using-function-compute-node</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/logicalnode</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/end-node</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/process-management-best-practice</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-retrieve</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/community-support-json-node-parser</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/june-2025-promotion-of-model-studio-inference-resource-plan</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/videos/qwen-vl-model-billing-notice</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/videos/qwen-model-billing-notice</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/videos/introduction-to-yungongkaiwu</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/voice-replica-1/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/videos/yi-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/introduction-to-cosyvoice-ssml-markup-language</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/videos/qwen-model-free-quota-adjustment</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/videos/alibaba-cloud-model-studio-quick-start</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/videos/experience-models</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/videos/tongyi-qianwen-discontinuation-notice</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/videos/manage-system/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/videos/model-billing-notice</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/connect-to-rds-for-knowledge-base</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-dir-knowledge-index/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-creatememory</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-listmemories</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-creatememorynode</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-getmemorynode</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-listmemorynodes</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-dir-long-term-memory/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-deletememorynode</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-deletememory</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/latex-capability-support-description</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-createindex</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-addfile</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-describefile</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-creatememory?spm=a2c4g.11186623.0.0.586c6610Kg0bkj</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/upload-file?spm=a2c4g.11186623.help-menu-search-2400256.d_0</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/upload-documents-by-calling-api?spm=a2c4g.11186623.0.0.2e2183749WPvAJ</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-listchunks</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/cosyvoice-clone-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/call-rag-application-through-api-old</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/custom-hot-words</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/custom-hot-words-for-gummy</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/recording-guide</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/paraformer-recorded-speech-recognition-restful-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/dashscopellm-in-llamaindex</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/data-import-instructions?spm=a2c4g.11186623.help-menu-2400256.d_1_8_0_2.6a316c77ulo2FN</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/glm-4-5</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/videos/business-space-management</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/facechain-quick-start</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/facechain-billing</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/wordart-billing</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/billing-for-outfitanyone</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/stable-diffusion-3-5-apis</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/stable-diffusion-billing</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/flux-pricing</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/sentence-java-sdk</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/sentence-python-sdk</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/sentence-websocket-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/real-time-speech-recognition-and-translation-api-details/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/sentence-recognition-and-translation-api-details/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/paraformer-recorded-speech-recognition-java-sdk</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/paraformer-recorded-speech-recognition-python-sdk</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/paraformer-in-high-concurrency-scenarios</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/sambert-in-high-concurrency-scenarios</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/wanx-video-sepical-effects</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/best-practices-for-workflow-integration-video-understanding</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/dashscopecloudindex-and-dashscopecloudretriever</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/apikey</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/media-retail-article-style-and-format-learning</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/e-commerce-retail-marketing-copywriting</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/official-application-upgrade-announcement</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-getindexjobstatus</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-updatememory</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-submitindexjob</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-submitindexadddocumentsjob</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-listindexdocuments</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-listindices</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-deleteindex</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-deleteindexdocument</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-addcategory</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-listcategory</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-deletecategory</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-applyfileuploadlease</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-listfile</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-deletefile</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-updatefiletag</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-createprompttemplate</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-getprompttemplate</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-updateprompttemplate</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-deleteprompttemplate</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-listprompttemplates</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-getmemory</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-bailian-2023-12-29-updatememorynode</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/dashscopeparse</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/gbi-best-practices</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/xiyan-gbi-local-data-best-practices</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/official-database-sample-for-demonstration</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/videos/activate-alibaba-cloud-model-studio</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/tool-calling-overview/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/streaming-output</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/loop-attributes-description</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/tongyi-xiaomi-ccai-update-announcement/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/technology-integration-scheme</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-reference-2/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/best-practices/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/call-tyxm-ccai-aio-api/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/quanmiao-lightapp-faq</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/tongyi-xiaomi-ccai-dialogue-analysis-aio-billing-item-change-notice</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/use-and-authorize-ram-users-for-ccai-dialogue-analysis</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/brief-introduction-of-ai-podcast</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-reference-aipodcast/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/multimodal-products-overview</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/product-billing</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/multimodal-guidelines/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/multimodal-sdk/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/multimodal-api-reference/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/multimodal-best-practices/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/multimodal-products-faq</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-aipodcast-2025-02-28-podcasttasksubmit</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/brief-introduction-of-gbi-products</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/xiyan-gbi-user-guide/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/user-guide/xiyan-update-announcement</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/dingtalk-card-integrates-xiyan-gbi-question-and-answer-function</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/tongyi-farui-faq</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/miaobi-miaoce-shenjiao/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/miaosou-and-miaodu/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/ai-quan-miao-development-document/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-farui-2024-06-28-runcontractresultgeneration</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/light-application-update-announcement/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/light-application-billing-document/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/light-application-guidelines-for-use/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/development-documentation/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/miaosou-introduce-data-source-through-api</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/product-overview-xiaomi-beebot-agent</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/billing-description-tongyi-xiaomi-beebot-agent</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/guidelines-for-use</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/api-reference-5/</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://help.aliyun.com/zh/model-studio/tongyi-dianjin-overview</loc>
+  <lastmod>2025-08-09T12:09:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+
+
+</urlset>
